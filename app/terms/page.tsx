@@ -1,0 +1,1 @@
+export const metadata={title:"Terms of Use"}; export default function Terms(){return <main id="main" className="legal"><h1>Terms of Use</h1><p>Formal terms of use are being prepared for legal approval. Website content is provided for general corporate information and must not be interpreted as investment, legal or commercial advice.</p></main>}

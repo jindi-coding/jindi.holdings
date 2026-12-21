@@ -1,0 +1,1 @@
+export const metadata={title:"PAIA"}; export default function Paia(){return <main id="main" className="legal"><h1>PAIA</h1><p>Jindi Holdings&apos; approved PAIA manual and request process will be published here where applicable. No unverified company registration or information officer details are displayed.</p></main>}
