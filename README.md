@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:3000`.
+Open `http://localhost:3003`.
 
 ## Configuration
 
@@ -32,7 +32,7 @@ Deploy to any Node-compatible platform, or build the included Docker image:
 
 ```bash
 docker build -t jindi-holdings .
-docker run -p 3000:3000 --env-file .env jindi-holdings
+docker run -p 3003:3003 --env-file .env jindi-holdings
 ```
 
 ## Content operations
